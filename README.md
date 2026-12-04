@@ -122,4 +122,4 @@ Consulta el [registre de canvis](CHANGELOG.md).
 
 Gràcies a tota la comunitat viquipedista per fer possible el coneixement lliure.
 
-Nota: els documents tècnics han estat revisats per la IA Gepi.
+Nota: La documentació tècnica ha estat elaborada i revisada amb l'assistència de Gepi (intel·ligència artificial).
