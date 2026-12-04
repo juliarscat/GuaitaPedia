@@ -70,6 +70,41 @@ El paquet inclou `SHA256SUMS.txt` per comprovar la integritat dels fitxers que h
 
 La compatibilitat amb altres versions o variants del firmware no es pressuposa: el FAP ha de ser compatible amb l'API del firmware instal·lat.
 
+## Captures de pantalla
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="captures/1.png" width="384"><br>
+      Menú d'aplicacions
+    </td>
+    <td align="center">
+      <img src="captures/2.png" width="384"><br>
+      Integració a Catalanades
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="captures/3.png" width="384"><br>
+      Menú principal de GuaitaPedia
+    </td>
+    <td align="center">
+      <img src="captures/4.png" width="384"><br>
+      Lectura d'un article
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="captures/5.png" width="384"><br>
+      Navegació per categories
+    </td>
+    <td align="center">
+      <img src="captures/6.png" width="384"><br>
+      Cerca de categories
+    </td>
+  </tr>
+</table>
+
 ## Llicències i atribucions
 
 - Codi de GuaitaPedia: [GNU GPL-3.0](LICENSE).
