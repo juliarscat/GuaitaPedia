@@ -1,0 +1,9 @@
+Codi font de GuaitaPedia 0.3.1
+
+Executa ufbt dins d'aquesta carpeta. La compilació de referència es va
+fer amb l'SDK oficial de Flipper Zero 1.5.1, plataforma f7, API 88.2.
+El resultat és dist/guaitapedia.fap. La font amb accents ja està inclosa
+a latin_glyphs.h.
+
+Per instal·lar GuaitaPedia, copia les carpetes apps i apps_data del
+paquet final a l'arrel de la microSD.

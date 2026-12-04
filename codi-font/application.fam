@@ -1,0 +1,10 @@
+App(
+    appid="guaitapedia",
+    name="GuaitaPedia",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="guaitapedia_app",
+    requires=["gui", "storage"],
+    stack_size=4096,
+    fap_category="Catalanades",
+    fap_version="0.3.1",
+)

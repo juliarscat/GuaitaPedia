@@ -1,0 +1,44 @@
+GUAITAPEDIA — LLICÈNCIA DELS CONTINGUTS ENCICLOPÈDICS
+
+Font: Viquipèdia en català (https://ca.wikipedia.org/)
+Bolcat de referència: 2026-12-01
+Bolcats originals: https://dumps.wikimedia.org/cawiki/
+Autoria: la comunitat de contribuïdors de la Viquipèdia i els altres
+autors i titulars identificats en les atribucions originals.
+
+Els continguts textuals reutilitzats i les seves adaptacions es
+distribueixen sota la llicència Creative Commons Reconeixement-
+CompartirIgual 4.0 Internacional (CC BY-SA 4.0), llevat dels continguts
+als quals siguin aplicables altres condicions, llicències o excepcions.
+No es concedeixen drets sobre materials de tercers més enllà dels
+permesos per les seves llicències o la legislació aplicable.
+
+Llicència: https://creativecommons.org/licenses/by-sa/4.0/
+Text jurídic: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Condicions d'ús de Wikimedia:
+https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use
+
+La llicència permet compartir i adaptar el material, també amb finalitats
+comercials, respectant el reconeixement de l'autoria, la indicació dels
+canvis i les condicions de CompartirIgual. No s'hi poden imposar
+restriccions addicionals incompatibles amb la llicència.
+
+MODIFICACIONS
+Els articles s'han processat per a la consulta fora de línia al Flipper
+Zero. S'han conservat text, encapçalaments i llistes, s'han eliminat les
+imatges i les taules i s'ha adaptat el format a les limitacions del lector.
+La base no és una reproducció íntegra del format original de les pàgines.
+
+ATRIBUCIONS
+Consulteu ATTRIBUTIONS.md i el fitxer
+apps_data/guaitapedia/atribucions.tsv.gz del paquet complet.
+Cal respectar també les atribucions especials i els avisos de llicència
+que siguin aplicables als continguts importats d'altres fonts.
+
+Aquesta nota no substitueix el text jurídic de CC BY-SA 4.0. La llicència
+GNU GPL-3.0 del fitxer LICENSE s'aplica al codi de l'aplicació, no als
+articles de la Viquipèdia. La tipografia DejaVu té llicència pròpia.
+
+GuaitaPedia és un projecte independent, no afiliat ni avalat per la
+Wikimedia Foundation. Els continguts es faciliten sense garantia
+d'exactitud, actualitat o adequació a una finalitat concreta.

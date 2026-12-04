@@ -1,0 +1,15 @@
+Viquipèdia en català · bolcat de Wikimedia del 2026-12-01
+https://dumps.wikimedia.org/cawiki/20261201/
+
+Autoria: col·laboradors de la Viquipèdia en català.
+Llicència general del text: CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+Alguns textos tenen les indicacions d'atribució addicionals indicades
+al seu article d'origen. Atribucions per article i revisió al TSV comprimit.
+Per veure la pàgina i la seva autoria a partir de l'oldid, obre
+https://ca.wikipedia.org/w/index.php?oldid=OLDID i consulta'n l'historial.
+
+Adaptació per a PocketPedia: extracció i neteja del wikitext,
+normalització dels caràcters fora de Latin-1 i compressió en blocs.
+La base conté text, encapçalaments i llistes. Les imatges, les taules
+i diverses plantilles no es renderitzen en aquest lector.
